@@ -1,0 +1,33 @@
+body {
+  background-color: rgba(68, 68, 237, 0.762);
+  font: 15pt normal arial;
+}
+header {
+  text-align: center;
+  color: white;
+}
+article {
+  background-color: white;
+  font-size: 16px;
+  width: 500px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.592);
+}
+h1 {
+  text-align: center;
+}
+#msg {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  font-size: 32px;
+}
+img {
+  max-width: 450px;
+  padding: 20px;
+}
+footer {
+  text-align: center;
+  color: white;
+  font-style: italic;
+}

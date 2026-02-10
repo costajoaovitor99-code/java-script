@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 32px arial, helvetica, serif;
+        background-color: rgb(170, 253, 253);
+      }
+      .nome{
+        color: brown;
+    }
+    span{
+       
+    }
+    </style>
+  </head>
+  <body>
+    <script>
+      var nome = prompt("Qual é o seu nome?");
+      document.write(`Olá ${nome}! Seu nome tem <span class="nome">${nome.length}</span> letras <br>`);
+      document.write(` Seu nome em minúsculas é <span class="nome">${nome.toLowerCase()}</span><br>`);
+      document.write(`Seu nome em maiúsculas é <span class="nome">${nome.toUpperCase()}</span>`)
+    </script>
+  </body>
+</html>

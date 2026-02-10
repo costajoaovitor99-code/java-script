@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Primeiros passos com DOM</title>
+    <style>
+      body {
+        background-color: rgba(0, 0, 0, 0.515);
+        color: white;
+        font: normal Arial;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Iniciando estudos com DOM</h1>
+    <p>Aqui vai o resultado</p>
+    <p>Aprendendo a usar <strong>DOM</strong> em JavaScript</p>
+    <div id="link">Clique em mim</div>
+    <script>
+      var p1 = document.getElementsByTagName('p')[1]
+      document.write(p1.innerHTML)
+      var d = document.getElementById('link')
+      d.style.background = 'green'
+    </script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hora atual</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body onload="carregar()">
+    <header>
+      <h1>Relógio da web</h1>
+    </header>
+    <article>
+      <div id="msg">
+        <p>Aqui vai a mensagem</p>
+      </div>
+      <div id="foto">
+        <img id="imagem" src="imagens/manha.png" alt="" />
+      </div>
+    </article>
+    <footer>
+      <p>João Vítor Costa</p>
+    </footer>
+    <script>
+      function carregar() {
+        var msg = document.getElementById("msg");
+        var img = document.getElementById("imagem");
+        var data = new Date();
+        var hora = data.getHours();
+        msg.innerHTML = `Agora são ${hora} horas.`;
+
+        if (hora <= 12 && hora >= 0) {
+          img.src = "imagens/manha.png";
+          document.body.style.background = "#ced0cd";
+        } else if (hora > 12 && hora < 18) {
+          img.src = "imagens/tarde.png";
+          document.body.style.background = "#eeb765";
+        } else {
+          img.src = "imagens/noite.png";
+          document.body.style.background = "black";
+        }
+      }
+    </script>
+  </body>
+</html>
